@@ -5,7 +5,7 @@ End-to-end data analytics project analyzing India's Unified Payments Interface (
 
 
 
-Show Image
+
 
 
 📊 Live Dashboard
